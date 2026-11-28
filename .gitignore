@@ -1,0 +1,10 @@
+@"
+.env
+venv/
+__pycache__/
+docs/
+docs_bnm/
+storage*/
+answers_cache*.json
+results*.csv
+"@ | Set-Content -Encoding ascii .gitignore

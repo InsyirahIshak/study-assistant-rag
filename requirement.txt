@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+pypdf
+llama-index-core
+llama-index-llms-google-genai
+llama-index-embeddings-huggingface
+

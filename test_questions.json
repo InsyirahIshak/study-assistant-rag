@@ -1,0 +1,375 @@
+[
+  {
+    "question": "In what year was the Dartmouth Conference held?",
+    "keywords": [
+      "1956"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which IBM computer beat chess grandmaster Gary Kasparov, and in what year?",
+    "keywords": [
+      "deep blue",
+      "1997"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which company developed AlphaFold, the AI that predicts protein structures?",
+    "keywords": [
+      "deepmind"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How much did the AI painting Edmond de Belamy sell for at Christie's?",
+    "keywords": [
+      "432,500"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How many users did ChatGPT register in its first 2 months?",
+    "keywords": [
+      "100 million"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What three components explain why AI has suddenly exploded in recent years?",
+    "keywords": [
+      "algorithms",
+      "data",
+      "comput"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How does the Oxford English Dictionary define AI?",
+    "keywords": [
+      "intelligent behavio"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "In what format are rules usually written in traditional programming?",
+    "keywords": [
+      "if-then-else"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "In the 2023 Swedish breast cancer screening study, by how much did AI reduce the workload?",
+    "keywords": [
+      "50%"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Why are AI systems sometimes called 'black boxes'?",
+    "keywords": [
+      "black box"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What are the three main ways an AI system can be trained?",
+    "keywords": [
+      "supervised",
+      "unsupervised",
+      "reinforcement"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Who are the three researchers nicknamed the 'Godfathers of AI'?",
+    "keywords": [
+      "lecun",
+      "hinton",
+      "bengio"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What was the name of Alan Turing's 1950 paper that introduced the Turing Test?",
+    "keywords": [
+      "computing machinery and intelligence"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How much data per year could the world produce by 2025, according to the European Parliament paper?",
+    "keywords": [
+      "175"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which two new units of data measurement were agreed in 2022?",
+    "keywords": [
+      "ronnabyte",
+      "quettabyte"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "According to the CISCO Annual Internet Report 2023, how many networked devices are there in the world?",
+    "keywords": [
+      "29.3 billion"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What are the 4 V's of big data?",
+    "keywords": [
+      "volume",
+      "velocity",
+      "variety",
+      "veracity"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is the difference between a data warehouse and a data lake?",
+    "keywords": [
+      "warehouse",
+      "lake",
+      "unstructured"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is it called when a data warehouse and a data lake are merged into one solution?",
+    "keywords": [
+      "lakehouse"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is Moore's Law?",
+    "keywords": [
+      "transistors",
+      "two years"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which company is the largest chip manufacturer in the world and what market share does it have?",
+    "keywords": [
+      "tsmc",
+      "55%"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What does TPU stand for and which company developed it?",
+    "keywords": [
+      "tensor",
+      "google"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How many GPU chips were in the supercomputer Microsoft built in 2020 to train ChatGPT?",
+    "keywords": [
+      "10,000"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is Isambard AI and how much did the UK commit to it?",
+    "keywords": [
+      "isambard",
+      "900 million"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which 2017 Google research paper is the origin of generative AI?",
+    "keywords": [
+      "attention is all you need"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What are the three types of AI by capability?",
+    "keywords": [
+      "narrow",
+      "general",
+      "super"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What two parts make up an AI expert system?",
+    "keywords": [
+      "knowledge base",
+      "inference engine"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is the difference between descriptive, diagnostic and prescriptive analytics?",
+    "keywords": [
+      "descriptive",
+      "diagnostic",
+      "prescriptive"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is an AI hallucination?",
+    "keywords": [
+      "incorrect"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What percentage of the world had never been connected to the internet in 2022, according to the ITU?",
+    "keywords": [
+      "34%"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What percentage of workers were offered AI training in the last 12 months, according to Randstad?",
+    "keywords": [
+      "13%"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is the rule of thumb for how many words one token equals?",
+    "keywords": [
+      "75"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What does 'alignment' mean in AI?",
+    "keywords": [
+      "human values"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How many people did IBM plan to train in AI by the end of 2026?",
+    "keywords": [
+      "2 million"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What is the capital of Mongolia?",
+    "unanswerable": true
+  },
+  {
+    "question": "How many parameters does GPT-4 have?",
+    "unanswerable": true
+  },
+  {
+    "question": "What is NVIDIA's stock price today?",
+    "unanswerable": true
+  },
+  {
+    "question": "What recommendations does the AI Risks & Governance report make about regulation?",
+    "unanswerable": true
+  },
+  {
+    "question": "Which programming language is best for building AI applications?",
+    "unanswerable": true
+  },
+  {
+    "question": "Who won the 2022 FIFA World Cup final and what was the score?",
+    "unanswerable": true
+  },
+  {
+    "question": "Which late Beatle's singing was pulled out of an old demo recording using AI for the band's final song?",
+    "keywords": [
+      "lennon"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Why can't you just keep adding more rules to build a reliable AI doctor the old-fashioned way?",
+    "keywords": [
+      "rules",
+      "exceptions"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Which two foundries together make about 70% of the world's chips?",
+    "keywords": [
+      "tsmc",
+      "samsung"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Why did Hollywood writers and actors go on strike in 2023, in relation to AI?",
+    "keywords": [
+      "script"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How is a TPU different from a GPU in the way it handles calculations?",
+    "keywords": [
+      "matrix",
+      "parallel"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How much money have the US, the EU and China each set aside to boost their chip industries?",
+    "keywords": [
+      "52 billion",
+      "42 billion",
+      "300 billion"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Of all the internet-connected gadgets Cisco counted, how many are Internet of Things devices?",
+    "keywords": [
+      "14.7"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Wat is the diffrence between narow AI and general AI?",
+    "keywords": [
+      "specific",
+      "human"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "Who wrote the 2017 paper that started genrative AI and what architecure did it introduce?",
+    "keywords": [
+      "transformer"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "What persentage of 15-24 year olds is online, compard to the rest of the popultion?",
+    "keywords": [
+      "75%",
+      "65%"
+    ],
+    "source": "Introduction to AI.pdf"
+  },
+  {
+    "question": "How many parameters does the Falcon 180B chatbot have?",
+    "unanswerable": true
+  },
+  {
+    "question": "What share of internet traffic comes from Netflix streaming?",
+    "unanswerable": true
+  },
+  {
+    "question": "How many quettabytes of data will the world generate in 2030?",
+    "unanswerable": true
+  }
+]

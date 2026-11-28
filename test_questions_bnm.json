@@ -1,0 +1,161 @@
+[
+  {
+    "question": "What is the maximum initial deposit a bank can ask for on a basic savings account and on a basic current account?",
+    "keywords": [
+      "rm20",
+      "rm100"
+    ]
+  },
+  {
+    "question": "What is the minimum interest rate a conventional basic savings account must pay?",
+    "keywords": [
+      "0.25%"
+    ]
+  },
+  {
+    "question": "When does this policy document come into effect?",
+    "keywords": [
+      "1 april 2026"
+    ]
+  },
+  {
+    "question": "After how long without any activity is a basic account treated as dormant?",
+    "keywords": [
+      "year"
+    ]
+  },
+  {
+    "question": "How much can a bank charge to replace a physical debit card that was lost because of the customer's own carelessness?",
+    "keywords": [
+      "rm12"
+    ]
+  },
+  {
+    "question": "What is the most a bank can charge if a basic account is closed within three months of opening?",
+    "keywords": [
+      "rm20"
+    ]
+  },
+  {
+    "question": "What service fee can a bank charge on a basic current account, and for which accounts?",
+    "keywords": [
+      "rm10",
+      "1,000"
+    ]
+  },
+  {
+    "question": "What happens to a dormant basic account that has RM10 or less in it?",
+    "keywords": [
+      "close",
+      "absorb"
+    ]
+  },
+  {
+    "question": "Who qualifies for a basic account because of their age?",
+    "keywords": [
+      "60"
+    ]
+  },
+  {
+    "question": "I'm 19 and studying full time. Can I open a basic account?",
+    "keywords": [
+      "student"
+    ]
+  },
+  {
+    "question": "My bank refused to give me a basic account. What do they have to tell me?",
+    "keywords": [
+      "reason",
+      "bnmlink"
+    ]
+  },
+  {
+    "question": "Will I have to pay anything to get a debit card with my basic account?",
+    "keywords": [[
+      "free",
+      "not impose",
+      "no fee"
+    ]]
+  },
+  {
+    "question": "A child can't sign contracts alone, so how can a minor still get a basic savings account?",
+    "keywords": [
+      "custodial"
+    ]
+  },
+  {
+    "question": "How do the requirements for digital banks differ from regular banks for basic accounts when it comes to channels and debit cards?",
+    "keywords": [
+      "virtual debit",
+      "online"
+    ]
+  },
+  {
+    "question": "What is the minimum set of online banking services a bank must give basic account holders?",
+    "keywords": [
+      "enquiry",
+      "bill payment",
+      "transfer"
+    ]
+  },
+  {
+    "question": "What reports do banks have to send to BNM about basic accounts, and how do they submit them?",
+    "keywords": [
+      "biannual",
+      "statsmart"
+    ]
+  },
+  {
+    "question": "Which older guidelines does this policy document replace?",
+    "keywords": [
+      "2004",
+      "2009"
+    ]
+  },
+  {
+    "question": "Do Shariah-compliant basic savings accounts also have to pay a minimum profit rate?",
+    "keywords": [
+      "0.25%",
+      "sales-based"
+    ]
+  },
+  {
+    "question": "Wich enterprises can open a basic curent account?",
+    "keywords": [
+      "micro",
+      "small"
+    ]
+  },
+  {
+    "question": "Wen is the first self assesment report due?",
+    "keywords": [
+      "second year"
+    ]
+  },
+  {
+    "question": "Can banks charge a fee for a cheque book on a basic curent account?",
+    "keywords": [
+      "stamp duty"
+    ]
+  },
+  {
+    "question": "What is the maximum daily ATM withdrawal limit for a basic savings account?",
+    "unanswerable": true
+  },
+  {
+    "question": "How many basic accounts were opened in Malaysia in 2025?",
+    "unanswerable": true
+  },
+  {
+    "question": "What is the daily DuitNow transfer limit for a basic account?",
+    "unanswerable": true
+  },
+  {
+    "question": "Which documents exactly do I need to bring to open a basic account?",
+    "unanswerable": true
+  },
+  {
+    "question": "What interest rate does a basic current account pay?",
+    "unanswerable": true
+  }
+]
